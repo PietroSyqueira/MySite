@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: black;
+}
+h1{
+    padding-top: 300px;
+    padding-left: 100px;
+    font-size: 60px;
+    color: blueviolet;
+}
+p{
+    color: aliceblue;
+    font-size: 30px;
+    padding-left: 100px;
+}
+a{
+    color: white;
+    font-size: 20px;
+    padding-left: 100px;
+}
+h2{
+    color: aliceblue;
+    background-color: red;
+    padding-top: 100px;
+    text-align: center;
+}
+img{
+    height: 400px;
+    display: flexbox;
+    justify-content: center;
+    padding-left: 700px;
+}
+
